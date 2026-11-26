@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Patient Appointment Management</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>City Care Hospital</h1>
+        <p>Your Health, Our Priority</p>
+
+        <nav aria-label="Main Navigation">
+            <a href="#home">Home</a> |
+            <a href="#services">Services</a> |
+            <a href="#doctors">Doctors</a> |
+            <a href="#appointment">Appointment</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to City Care Hospital</h2>
+            <p>
+                City Care Hospital provides quality healthcare
+                services with experienced doctors and modern facilities.
+            </p>
+        </section>
+
+        <section id="services">
+            <h2>Our Hospital Services</h2>
+
+            <article>
+                <h3>Emergency Care</h3>
+                <p>24/7 emergency medical services for patients.</p>
+            </article>
+
+            <article>
+                <h3>Cardiology</h3>
+                <p>Special care and treatment for heart diseases.</p>
+            </article>
+
+            <article>
+                <h3>Pharmacy</h3>
+                <p>Availability of prescribed medicines.</p>
+            </article>
+
+            <article>
+                <h3>Laboratory</h3>
+                <p>Medical tests and diagnostic services.</p>
+            </article>
+        </section>
+
+        <section id="doctors">
+            <h2>Our Doctors</h2>
+
+            <article>
+                <h3>Dr. Ravi Kumar</h3>
+                <p>Specialization: Cardiologist</p>
+                <p>Availability: Monday to Friday</p>
+            </article>
+
+            <article>
+                <h3>Dr. Priya Sharma</h3>
+                <p>Specialization: Dermatologist</p>
+                <p>Availability: Monday to Saturday</p>
+            </article>
+
+            <article>
+                <h3>Dr. Arjun Reddy</h3>
+                <p>Specialization: General Physician</p>
+                <p>Availability: Monday to Friday</p>
+            </article>
+        </section>
+
+        <section id="appointment">
+            <h2>Patient Appointment Form</h2>
+
+            <form action="#" method="get">
+
+                <fieldset>
+                    <legend>Patient Details</legend>
+
+                    <p>
+                        <label for="name">Patient Name:</label>
+                        <input type="text" id="name" name="name"
+                        placeholder="Enter your name"
+                        autocomplete="name" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email"
+                        placeholder="Enter your email"
+                        autocomplete="email" required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone"
+                        placeholder="Enter 10 digit phone number"
+                        pattern="[0-9]{10}"
+                        autocomplete="tel" required>
+                    </p>
+
+                    <p>
+                        <label for="age">Age:</label>
+                        <input type="number" id="age" name="age"
+                        min="1" max="120" required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Appointment Details</legend>
+
+                    <p>
+                        <label for="doctor">Select Doctor:</label>
+                        <select id="doctor" name="doctor" required>
+                            <option value="">Choose a Doctor</option>
+                            <option value="Ravi Kumar">Dr. Ravi Kumar</option>
+                            <option value="Priya Sharma">Dr. Priya Sharma</option>
+                            <option value="Arjun Reddy">Dr. Arjun Reddy</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="date">Appointment Date:</label>
+                        <input type="date" id="date" name="date"
+                        required>
+                    </p>
+
+                    <p>
+                        <label for="time">Appointment Time:</label>
+                        <input type="time" id="time" name="time"
+                        required>
+                    </p>
+
+                    <p>
+                        <label for="reason">Reason for Appointment:</label>
+                        <textarea id="reason" name="reason"
+                        rows="4" cols="30"
+                        placeholder="Enter your health problem"
+                        required></textarea>
+                    </p>
+                </fieldset>
+
+                <button type="submit">Book Appointment</button>
+                <button type="reset">Reset Form</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>Contact Us</h2>
+        <address>
+            City Care Hospital,<br>
+            Vijayawada, Andhra Pradesh, India.<br>
+            Email: citycare@example.com<br>
+            Phone: 9876543210
+        </address>
+
+        <p>&copy; 2026 City Care Hospital. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
